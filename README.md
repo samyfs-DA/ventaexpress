@@ -11,7 +11,7 @@
 - Which month had better sales?
 - Which city had higher sales?
 
-**Methology**
+**Methodology**
 - **Data processing** involves cleaning data. This means removing null values, duplicates, and columns with incorrect forms or types. It also involves combining or splitting information.
 - **Document** the challenges and changes needed.
 - **To organize data**, we need to follow best practices.
