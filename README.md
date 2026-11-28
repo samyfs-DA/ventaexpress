@@ -1,7 +1,7 @@
 # VentaExpress
 
 ## Sales Data Analysis in "VentaExpress".
-<img width="48" height="48" src="https://img.icons8.com/fluency/48/google-sheets--v1.png" alt="google-sheets--v1"/> <img width="48" height="48" src="https://img.icons8.com/fluency/48/ms-excel.png" alt="ms-excel"/><br>
+<img width="48" height="48" src="https://img.icons8.com/fluency/48/google-sheets--v1.png" alt="google-sheets--v1" title="Google Sheets"/> <img width="48" height="48" src="https://img.icons8.com/fluency/48/ms-excel.png" alt="ms-excel" title="Excel" /><br>
 "VentaExpress" is a growing e-commerce company. The first step in any data analysis is to clean and organize the data so that stakeholders can make informed decisions, such as identifying which city had the best sales and determining the best month in the last quarter of 2024.
 
 **Key Questions**
